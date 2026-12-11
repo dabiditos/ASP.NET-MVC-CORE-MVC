@@ -3,8 +3,8 @@
 # docker
 docker compose up -d
 
-add-migration
-uptade-database
+dotnet ef migrations add CriarTabelaEmployees
+dotnet ef database update
 
 # correr app
 (entrar no diretorio primeiro) cd EmployeesManagement/

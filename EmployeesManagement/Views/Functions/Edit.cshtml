@@ -1,0 +1,21 @@
+@model EmployeesManagement.Models.Function
+@{
+    ViewData["Title"] = "Editar Função";
+}
+<h1>Editar Empregado</h1>
+<input type="hidden" asp-for="Id" />
+<form asp-action="Edit" method="post">
+    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+    <div class="mb-3">
+        <label asp-for="Cargo" class="form-label"></label>
+        <input asp-for="Cargo" class="form-control" />
+        <span asp-validation-for="Cargo" class="text-danger"></span>
+    </div>
+    <div class="mb-3 form-check">
+        <label asp-for="Activo" class="form-check-input"></label>
+        <input asp-for="Activo" class="form-check-label" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Guardar</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancelar</a>
+</form>
